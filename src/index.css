@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Fresh fruit color palette */
+    --background: 120 40% 98%;
+    --foreground: 140 60% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 140 60% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 60% 15%;
+
+    /* Fresh lime green primary */
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Soft mint secondary */
+    --secondary: 150 40% 95%;
+    --secondary-foreground: 140 60% 15%;
+
+    --muted: 150 30% 92%;
+    --muted-foreground: 140 20% 45%;
+
+    /* Vibrant orange accent */
+    --accent: 30 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 30% 88%;
+    --input: 150 30% 88%;
+    --ring: 142 76% 36%;
+
+    --radius: 1rem;
+
+    /* Gradient tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(160 70% 45%) 100%);
+    --gradient-button: linear-gradient(135deg, hsl(30 100% 50%) 0%, hsl(45 100% 55%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(150 40% 98%) 100%);
+    --gradient-background: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(150 40% 96%) 100%);
+
+    /* Shadow tokens */
+    --shadow-sm: 0 2px 8px hsla(142 76% 36% / 0.08);
+    --shadow-md: 0 4px 16px hsla(142 76% 36% / 0.12);
+    --shadow-lg: 0 8px 32px hsla(142 76% 36% / 0.16);
+    --shadow-fruit: 0 10px 30px hsla(30 100% 50% / 0.2);
+
+    /* Animation tokens */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 140 40% 8%;
+    --foreground: 150 30% 95%;
+
+    --card: 140 35% 12%;
+    --card-foreground: 150 30% 95%;
+
+    --popover: 140 35% 12%;
+    --popover-foreground: 150 30% 95%;
+
+    --primary: 142 70% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 140 30% 18%;
+    --secondary-foreground: 150 30% 95%;
+
+    --muted: 140 30% 18%;
+    --muted-foreground: 150 20% 60%;
+
+    --accent: 30 100% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 150 30% 95%;
+
+    --border: 140 30% 18%;
+    --input: 140 30% 18%;
+    --ring: 142 70% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
